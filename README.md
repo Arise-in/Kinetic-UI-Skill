@@ -35,35 +35,6 @@ Most design skills fail for two predictable reasons:
 2. **3-Line Lazy Disclosure (Low-Token Architecture):** Every module in `theory/` opens with an exact 3-line header (`# Title`, `> **Summary:**`, `> **Load when:**`). The agent inspects the Fast Routing Table (or lines 1–3 only) and loads **just the 4–8 files** required for the active task—never the entire repository.
 3. **Strict Conflict-Precedence & Evidence Discipline:** Every rule separates verified platform specs (Apple `pt`, Android `dp`, WCAG 2.2 `px`), real physical/optical math (analytical springs, Snell/Fresnel glass optics, Weber-Fechner perceptual curves), and design heuristics. Hard laws (**Accessibility**, **No Shimmer**, **No 1px Glass Borders**, **Continuous-Time Physics**) automatically override generic web defaults.
 
-### Agentic Execution Flow
-
-```mermaid
-flowchart TD
-    A["User Request (Design / Audit / Motion / Scroll / Player)"] --> B["Read SKILL.md (Mandatory Gatekeeper)"]
-    B --> C["Scan Fast Routing Table & 3-Line File Headers"]
-    C --> D["Load Only 4-8 Relevant Modules (Low Token Cost)"]
-
-    D --> E1["Core Theory (theory/00-17)"]
-    D --> E2["Apple HIG Subset (references/core, craft, components)"]
-
-    E1 --> F["Phase Zero Audit & Baseline (Release/Profile Only)"]
-    E2 --> F
-
-    F --> G["Apply Conflict-Precedence Law"]
-    G --> G1["1. Accessibility & Hard DON'Ts (14-anti-slop, 07-no-shimmer)"]
-    G --> G2["2. Continuous-Time Physics & Low-Memory (01-06)"]
-    G --> G3["3. Spatial, Optical Materials & 58 UX Laws (09-13, 15-17)"]
-
-    G1 --> H["Build Real Code or Concrete Framework Fixes"]
-    G2 --> H
-    G3 --> H
-
-    H --> I{"Pre-Ship Gate (08-validation & 14-anti-slop)"}
-    I -- "Any Critical / Grade F" --> J["Fix Violations (Zero Shimmer, Contrast, Physics, Leaks)"]
-    J --> I
-    I -- "Verified Pass (Grade A / B)" --> K["Deliver Code + Exact 4-Bullet Measured Report"]
-```
-
 ---
 
 ## Agentic Installation
@@ -116,6 +87,61 @@ Clone https://github.com/Arise-in/Kinetic-UI-Skill.git into my project's skills 
   git submodule add https://github.com/Arise-in/Kinetic-UI-Skill.git .design-skills/kinetic-ui
   ```
   Point `AGENTS.md`, `.windsurfrules`, or `.ai-rules` to `.design-skills/kinetic-ui/SKILL.md`.
+
+## How to Use & Prompt in Antigravity
+
+Once installed in `.agents/skills/kinetic-ui` (with `GEMINI.md` active in your workspace), Antigravity automatically reads `SKILL.md` and lazy-loads only the 4–8 modules your task needs.
+
+### 1. Build a New Screen or Component (Anti-Slop + Spatial + Materials)
+
+> *"Using `kinetic-ui`, design and build the home feed and bottom navigation bar for [your app]. Follow `SKILL.md`—load only the relevant spatial, dark-mode, typography, and Liquid Glass files first, enforce zero 1px glass borders and `tabular-nums`, and self-grade the result (Grade A–F) before finishing."*
+
+### 2. Audit & Fix an Existing UI (Strict Grading)
+
+> *"Audit [file/screen/screenshot] using `kinetic-ui`. Cite exact `theory/` and `references/` headings for every Critical and High violation, check `14-anti-slop-and-design-donts.md`, give it a Grade A–F, and apply the concrete fixes directly in code."*
+
+### 3. Eliminate High-Velocity Scroll Jank + Add Breathing Skeletons
+
+> *"Run the `kinetic-ui` scroll & skeleton mission on [list/feed file]: profile the top 3 measured bottlenecks first, implement adaptive virtualization and the P0–P3 velocity-aware image pipeline, replace loading states with a zero-shimmer breathing skeleton (`0.92–1.00`, `2.8s`, single shared clock), run A/B/C benchmarks in Release/Profile mode, and report in the exact 4-bullet format."*
+
+### 4. Upgrade Motion Physics or Video Player Gestures
+
+> *"Using `kinetic-ui`, upgrade [component/video player] with continuous-time analytical springs (`theory/01`), hyperbolic rubber-banding (`theory/02`), and the video player gesture suite (`theory/04`: vertical-gear scrubber with re-anchoring, stackable ±10s double-tap, perceptual brightness/volume, 2.0x long-press, phase-plane swipe dismiss, and 3.5s auto-hide HUD). Run math + noisy gesture tests and report in the exact 4-bullet format."*
+
+### Prompting Tips for Best Results in Antigravity
+
+- **Name the target stack explicitly** (e.g., *Flutter*, *Jetpack Compose*, *React Native*, *Next.js*) so `references/core/cross-platform.md` translates Apple HIG terms accurately.
+- **Trigger `kinetic-ui` explicitly on short prompts** (e.g., *"with `kinetic-ui`, fix this modal"*) so the agent never skips the gatekeeper.
+- **Ask for the grade or 4-bullet report** when you want strict, measurable output without filler essays.
+
+### Agentic Execution Flow
+
+```mermaid
+flowchart TD
+    A["User Request (Design / Audit / Motion / Scroll / Player)"] --> B["Read SKILL.md (Mandatory Gatekeeper)"]
+    B --> C["Scan Fast Routing Table & 3-Line File Headers"]
+    C --> D["Load Only 4-8 Relevant Modules (Low Token Cost)"]
+
+    D --> E1["Core Theory (theory/00-17)"]
+    D --> E2["Apple HIG Subset (references/core, craft, components)"]
+
+    E1 --> F["Phase Zero Audit & Baseline (Release/Profile Only)"]
+    E2 --> F
+
+    F --> G["Apply Conflict-Precedence Law"]
+    G --> G1["1. Accessibility & Hard DON'Ts (14-anti-slop, 07-no-shimmer)"]
+    G --> G2["2. Continuous-Time Physics & Low-Memory (01-06)"]
+    G --> G3["3. Spatial, Optical Materials & 58 UX Laws (09-13, 15-17)"]
+
+    G1 --> H["Build Real Code or Concrete Framework Fixes"]
+    G2 --> H
+    G3 --> H
+
+    H --> I{"Pre-Ship Gate (08-validation & 14-anti-slop)"}
+    I -- "Any Critical / Grade F" --> J["Fix Violations (Zero Shimmer, Contrast, Physics, Leaks)"]
+    J --> I
+    I -- "Verified Pass (Grade A / B)" --> K["Deliver Code + Exact 4-Bullet Measured Report"]
+```
 
 ---
 
