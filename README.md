@@ -7,17 +7,15 @@
 *A modular, token-efficient agent skill where designing or shipping UI without reading the matching theory and platform references is a critical violation.*
 
 <p>
-  <a href="https://github.com/Arise-in/kinetic-ui-skill/stargazers">
-    <img src="https://img.shields.io/github/stars/Arise-in/kinetic-ui-skill?style=flat-square&color=111827" alt="GitHub Stars" />
+  <a href="https://github.com/Arise-in/Kinetic-UI-Skill">
+    <img src="https://img.shields.io/badge/GitHub-Kinetic--UI--Skill-111827?style=flat-square&logo=github&logoColor=white" alt="Kinetic UI Skill on GitHub" />
   </a>
-  <a href="https://github.com/Arise-in/kinetic-ui-skill/network/members">
-    <img src="https://img.shields.io/github/forks/Arise-in/kinetic-ui-skill?style=flat-square&color=1f2937" alt="GitHub Forks" />
+  <img src="https://img.shields.io/badge/visibility-private-6b7280?style=flat-square&logo=github&logoColor=white" alt="Private repository" />
+  <a href="https://github.com/Arise-in/Kinetic-UI-Skill/tree/main">
+    <img src="https://img.shields.io/badge/default%20branch-main-0f766e?style=flat-square&logo=git&logoColor=white" alt="Default branch: main" />
   </a>
-  <a href="https://github.com/Arise-in/kinetic-ui-skill/commits/main">
-    <img src="https://img.shields.io/github/last-commit/Arise-in/kinetic-ui-skill?style=flat-square&color=0f766e" alt="Last Commit" />
-  </a>
-  <a href="https://github.com/Arise-in/kinetic-ui-skill">
-    <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FArise-in%2Fkinetic-ui-skill&count_bg=%230F172A&title_bg=%23334155&title=HITS&edge_flat=true" alt="Hit Counter" />
+  <a href="https://github.com/Arise-in/Kinetic-UI-Skill">
+    <img src="https://visitor-badge.laobi.icu/badge?page_id=Arise-in.Kinetic-UI-Skill&left_color=%23334155&right_color=%230f766e" alt="Repository Visitors" />
   </a>
 </p>
 
@@ -77,16 +75,16 @@ This repo ships with native entry points for every major agent (`SKILL.md`, `AGE
 Works across Claude Code, Cursor, Codex, Antigravity, Windsurf, and OpenCode:
 
 ```bash
-npx skills add Arise-in/kinetic-ui-skill
+npx skills add Arise-in/Kinetic-UI-Skill
 ```
 
 Agent-specific variants:
 
 ```bash
-npx skills add Arise-in/kinetic-ui-skill -a claude-code   # Claude Code
-npx skills add Arise-in/kinetic-ui-skill -a cursor        # Cursor
-npx skills add Arise-in/kinetic-ui-skill -a antigravity   # Antigravity / Gemini
-npx skills add Arise-in/kinetic-ui-skill -g               # User-wide install
+npx skills add Arise-in/Kinetic-UI-Skill -a claude-code   # Claude Code
+npx skills add Arise-in/Kinetic-UI-Skill -a cursor        # Cursor
+npx skills add Arise-in/Kinetic-UI-Skill -a antigravity   # Antigravity / Gemini
+npx skills add Arise-in/Kinetic-UI-Skill -g               # User-wide install
 ```
 
 ### Option 2: Autonomous Agent Bootstrap Prompt
@@ -94,28 +92,28 @@ npx skills add Arise-in/kinetic-ui-skill -g               # User-wide install
 Paste this directly into **Claude Code, Cursor, Codex, Windsurf, or Antigravity** so the agent installs and registers the skill automatically:
 
 ```text
-Clone https://github.com/Arise-in/kinetic-ui-skill.git into my project's skills folder (e.g., .claude/skills/kinetic-ui or .agents/skills/kinetic-ui). Register SKILL.md in my project rules file (.cursorrules, CLAUDE.md, AGENTS.md, or GEMINI.md) with a mandatory gatekeeper rule: before designing, reviewing, or modifying any UI, layout, surface, animation, gesture, scrolling list, video player interaction, or loading state, always read SKILL.md first, load only the 4–8 relevant files from theory/ and references/ using their 3-line headers, and never violate theory/14-anti-slop-and-design-donts.md.
+Clone https://github.com/Arise-in/Kinetic-UI-Skill.git into my project's skills folder (e.g., .claude/skills/kinetic-ui or .agents/skills/kinetic-ui). Register SKILL.md in my project rules file (.cursorrules, CLAUDE.md, AGENTS.md, or GEMINI.md) with a mandatory gatekeeper rule: before designing, reviewing, or modifying any UI, layout, surface, animation, gesture, scrolling list, video player interaction, or loading state, always read SKILL.md first, load only the 4–8 relevant files from theory/ and references/ using their 3-line headers, and never violate theory/14-anti-slop-and-design-donts.md.
 ```
 
 ### Option 3: Manual Setup by Agent
 
 - **Claude Code:**
   ```bash
-  git clone https://github.com/Arise-in/kinetic-ui-skill.git ~/.claude/skills/kinetic-ui
+  git clone https://github.com/Arise-in/Kinetic-UI-Skill.git ~/.claude/skills/kinetic-ui
   ```
 - **Cursor:**
   ```bash
-  git clone https://github.com/Arise-in/kinetic-ui-skill.git .cursor/skills/kinetic-ui
+  git clone https://github.com/Arise-in/Kinetic-UI-Skill.git .cursor/skills/kinetic-ui
   ```
   Keep or include its `.cursorrules` in your project root.
 - **Gemini CLI / Antigravity:**
   ```bash
-  git clone https://github.com/Arise-in/kinetic-ui-skill.git .agents/skills/kinetic-ui
+  git clone https://github.com/Arise-in/Kinetic-UI-Skill.git .agents/skills/kinetic-ui
   ```
   Keep or reference its `GEMINI.md` in your workspace rules.
 - **Codex / Windsurf / Other Agents:**
   ```bash
-  git submodule add https://github.com/Arise-in/kinetic-ui-skill.git .design-skills/kinetic-ui
+  git submodule add https://github.com/Arise-in/Kinetic-UI-Skill.git .design-skills/kinetic-ui
   ```
   Point `AGENTS.md`, `.windsurfrules`, or `.ai-rules` to `.design-skills/kinetic-ui/SKILL.md`.
 
@@ -124,7 +122,7 @@ Clone https://github.com/Arise-in/kinetic-ui-skill.git into my project's skills 
 ## Repository Structure
 
 ```text
-kinetic-ui-skill/
+Kinetic-UI-Skill/
 ├── README.md
 ├── LICENSE                                      # MIT License (with Apple HIG attribution note)
 ├── SKILL.md                                     # Master gatekeeper law, precedence rules & lazy-load router
@@ -199,20 +197,6 @@ A huge thank-you to the platform teams, researchers, standards bodies, and open-
 - **W3C WAI (WCAG 2.2)** — Normative relative luminance contrast math and Target Size Minimum (AA) / Enhanced (AAA) criteria.
 - **IBM Carbon, MDN Web Docs, web.dev & Nielsen Norman Group** — Spacing token scales, CSS box model, responsive web foundations, response-time thresholds (`0.1s / 1s / 10s`), and progressive disclosure research.
 - **Open-Source Ecosystem & UX Pioneers** — Paul Bakaus ([impeccable](https://github.com/pbakaus/impeccable)), [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md), [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills), [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp), [img2threejs](https://github.com/img2threejs/img2threejs), plus the interaction craft established by Radix, Floating UI, Sonner, Vaul, Don Norman, Ben Kamens, and Larry Tesler.
-
----
-
-## Star History
-
-<a href="https://www.star-history.com/?repos=arise-in%2Fkinetic-ui-skill&type=date&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=arise-in/kinetic-ui-skill&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=arise-in/kinetic-ui-skill&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=arise-in/kinetic-ui-skill&type=date&legend=top-left" />
- </picture>
-</a>
-
----
 
 <div align="center">
 
