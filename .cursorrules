@@ -1,0 +1,6 @@
+# Kinetic UI Skill (.cursorrules)
+Before designing, reviewing, or writing any UI, layout, surface/material, animation, gesture, scrolling list, video player interaction, or loading/skeleton code:
+1. Read `SKILL.md` first. Designing or coding UI without consulting this skill is a critical violation.
+2. Use the Fast Routing Table in `SKILL.md` (or inspect only lines 1-3 of files in `theory/`) and load only the 4-8 relevant files from `theory/` and `references/`.
+3. Strictly enforce `theory/14-anti-slop-and-design-donts.md` (no shimmer skeletons, no flat 1px borders on glass, no glass-on-glass, no Euler spring integration, no Debug-build benchmarks).
+4. Cite exact file and heading names for every design or engineering decision, and grade outputs against `theory/08-validation-benchmarks-and-grades.md`.
